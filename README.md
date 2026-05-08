@@ -4,6 +4,10 @@ A desktop app for creating transparent-background timer/countdown videos with fr
 
 ![Screenshot](screenshot.png)
 
+## Download
+
+Grab the latest Windows `.exe` from [Releases](https://github.com/j-wallhack/Timer-video-generator/releases). No installation required — just run it. FFmpeg is auto-downloaded on first use.
+
 ## Features
 
 - **Count Up / Count Down** modes
@@ -16,14 +20,15 @@ A desktop app for creating transparent-background timer/countdown videos with fr
 - Drag-to-position on canvas preview
 - Frame-by-frame preview with playback
 - Transparent background (ProRes 4444 with alpha)
-- Standalone Windows .exe build (auto-downloads FFmpeg on first run)
 
-## Requirements
+## Development
+
+### Requirements
 
 - Python 3.8+
 - FFmpeg (auto-downloaded on Windows, or install manually and add to PATH)
 
-## Setup
+### Setup
 
 ```bash
 pip install -r requirements.txt
@@ -32,11 +37,11 @@ python app.py
 
 Open http://localhost:5000 in your browser.
 
-## Build Standalone Executable
+### Build Standalone Executable
 
 ```bash
 pip install pyinstaller
 python build.py
 ```
 
-Output goes to `dist/TimerVideoGenerator/`. Place fonts in the `fonts/` subfolder next to the exe.
+Output goes to `dist/TimerVideoGenerator/`. Place custom fonts in the `fonts/` subfolder next to the exe.
